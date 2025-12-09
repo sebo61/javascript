@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      function fakt(x) {
+        let f = 1;
+        for (let i = 1; i <= x; i++) {
+          f = f * i;
+          }
+          return f;
+        
+      }
+
+      let n = Number(prompt("Bir sayı girin:"));
+      console.log(n+"!=" + fakt(n));
+    </script>
+  </body>
+</html>

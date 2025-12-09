@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <form>
+      Sayı:<input type="text" id="sayi" /><br />
+      Karesi:<span id="sonuc"></span><br />
+
+      <input type="button" value="Hesapla" onclick="karesi()" />
+    </form>
+    <script>
+      function karesi() {
+        let sayi, kare;
+        sayi = document.getElementById("sayi").value;
+        kare = sayi * sayi;
+        document.getElementById("sonuc").innerHTML = kare;
+      }
+    </script>
+  </body>
+</html>

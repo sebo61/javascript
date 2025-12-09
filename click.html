@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body onload="tarih()">
+
+    <p id="demo"></p>
+    <script>
+      function tarih (){
+        let an=new Date();
+        let yil=an.getFullYear();
+        let ay=an.getMonth()+1;
+        let gun=an.getDate();
+        
+        let Tarih="Tarih:"+gun+"/"+ay+"/"+"/"+yil;
+        document.getElementById("demo").innerHTML=Tarih;
+
+
+      }
+    </script>
+    </button>
+  </body>
+</html>

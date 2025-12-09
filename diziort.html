@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      var dizi = [10, 20, 30, 40, 12];
+      document.write("eleman sayısı:" + dizi.length);
+      dizi.sort();
+      document.write("<br/>sıralanmış hali:" + dizi);
+      dizi.reverse();
+      document.write("<br/>ters hali:" + dizi);
+      dizi.push(80);
+      document.write("<br/>80 eklendikten sonra:" + dizi);
+      dizi.unshift(5);
+      document.write("<br/>5 başa eklendikten sonra:" + dizi);
+      delete dizi[2];
+      document.write("<br/>2. eleman silindikten sonra:" + dizi);
+      let dizi2 = new Array(1, 2, 3);
+      let dizison = dizi.concat(dizi2);
+      document.write("<br/>yeni dizi:" + dizison);
+    </script>
+  </body>
+</html>

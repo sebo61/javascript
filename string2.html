@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      let kelime = "";
+      kelime = prompt("bir kelime giriniz:");
+      document.write(kelime.toUpperCase());
+
+      for (let i = 0; i < kelime.length; i++) {
+        document.write("<br>" + kelime[i]);
+      }
+      for (let i = kelime.length - 1; i >= 0; i--) {
+        document.write("dizi[" + i + "]=" + kelime[i] + "<br>");
+      }
+    </script>
+  </body>
+</html>

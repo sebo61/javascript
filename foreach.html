@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      let dizi = new Array();
+      let sozel = ["elma", "armut", "muz", "çilek", "karpuz"];
+
+      let n = Number(prompt("dizinin eleman sayısı:"));
+
+      for (let i = 0; i < n; i++) {
+        dizi[i] = Number(prompt("dizi[" + i + "]:"));
+      }
+
+      dizi.sort();
+      for (let k = 0; k < n; k++) {
+        document.write("dizi[" + k + "]=" + dizi[k] + "<br>");
+      }
+      dizi.reverse();
+      for (let m = 0; m < n; m++) {
+        document.write("dizi[" + m + "]=" + dizi[m] + "<br>");
+      }
+      sozel.sort();
+      for (let s = 0; s < sozel.length; s++) {
+        document.write("sozel[" + s + "]=" + sozel[s] + "<br>");
+      }
+      sozel.reverse();
+      for (let t = 0; t < sozel.length; t++) {
+        document.write("sozel[" + t + "]=" + sozel[t] + "<br>");
+      }
+    </script>
+  </body>
+</html>

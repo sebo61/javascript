@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <h1 id="manset">İlk Manşet</h1>
+    <p id="ilk"></p>
+    <p id="ikinci"></p>
+    <img
+      src="bayrak.jpeg"
+      id="bayrak"
+      onmouseover="karabayrak()"
+      onmouseout="albayrak()"
+    />
+
+    <script>
+      //içerik değiştirme
+      document.getElementById("manset").innerHTML = "son manşet!!";
+      document.getElementById("manset").style.color = "red";
+      document.getElementById("manset").style.fontFamily = "Arial";
+
+      document.getElementById("ilk").innerHTML = "<b>ilk pragraf</b>";
+      document.getElementById("ikinci").innerText = "<b>ikinci Pragraf</b>"; //
+
+      let bayragimiz = document.getElementById("bayrak");
+      function albayrak() {
+        bayragimiz.src = "bayrak.jpeg";
+      }
+      function karabayrak() {
+        bayragimiz.src = "bayrak2.jpeg";
+      }
+    </script>
+  </body>
+</html>

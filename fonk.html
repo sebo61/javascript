@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fonksiyonlar</title>
+    <script src="harici.js"></script>
+  </head>
+  <body>
+    <script>
+      function toplan(x) {
+        let toplam = 0;
+        for (let i = 0; i <= x; i++) {
+          toplam = toplam + i;
+        }
+        return toplam;
+      }
+
+      let n = Number(prompt("Bir sayı giriniz:"));
+      document.write(
+        "1'den " + n + "'e kadar olan sayıların toplamı: " + toplan(n)
+      );
+    </script>
+  </body>
+</html>

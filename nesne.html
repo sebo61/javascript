@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      class Daire {
+        constructor(yaricap) {
+          this.yaricap = yaricap;
+        }
+        alan() {
+          return Math.PI * this.yaricap * this.yaricap;
+        }
+        cevre() {
+          return 2 * Math.PI * this.yaricap;
+        }
+      }
+      let r1 = Number(prompt("1.Dairenin yarıçapını giriniz:"));
+      let d1 = new Daire(r1);
+
+      document.write("alan=" + d1.alan() + " çevre 1=" + d1.cevre());
+
+      let r2 = Number(prompt("2.Dairenin yarıçapını giriniz:"));
+      let d2 = new Daire(r2);
+      document.write("<br>alan=" + d2.alan() + " çevre 2=" + d2.cevre());
+    </script>
+  </body>
+</html>

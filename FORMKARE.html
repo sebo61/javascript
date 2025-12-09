@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body onload="odaklan()">
+    <form>
+      Sayı:<input type="text" id="sayi" /><br />
+      Karesi:<span id="karesi"></span><br />
+      <input type="button" value="Hesapla" onclick="hesapla()" />
+    </form>
+    <script>
+      function odaklan() {
+        document.getElementById("sayi").style.backgroundColor = "yellow";
+        document.getElementById("sayi").focus();
+      }
+      function hesapla() {
+        let sayi = document.getElementById("sayi").value;
+        if (sayi == "") {
+          alert("lütfen sayı giriniz.");
+          document.getElementById("sayi").style.backgroundColor = "red";
+          document.getElementById("sayi").focus();
+        } else {
+          sayi = Number(sayi);
+          if (sayi <= 0) {
+            alert("pozitif sayı giriniz.");
+            document.getElementById("sayi").style.backgroundColor = "red";
+            document.getElementById("sayi").focus();
+          } else {
+            let kare = sayi * sayi;
+            document.getElementById("karesi").innerHTML = kare;
+            document.getElementById("sayi").style.backgroundColor = "yellow";
+            document.getElementById("sayi").focus();
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <h2>Form ile throw Uygulaması</h2>
+    <form>
+      Ders Notu:<input type="text" id="dersnotu" /><br />
+      <input type="button" value="Kontrol Et" onclick="kontrol()" /><br />
+    </form>
+    <p id="hatailetisi"></p>
+    <p id="girilendeger"></p>
+    <script>
+      function kontrol() { 
+        let dersnotu, hatailetisi;
+
+        //önceki hata iletisini sime
+        hatailetisi = document.getElementById("hatailetisi");
+        hatailetisi.innerHTML = "";
+        //ders notun baskılarınızı alabilirsiniz. (sınav bilgi işlem)
+        dersnotu = document.getElementById("dersnotu").value;
+        try {
+          if (dersnotu == "") throw "ders notu girilmemiş.";
+          if (isNaN(dersnotu)) throw "sayısal değer girilmemiş.";
+          dersnotu = Number(dersnotu);
+          if (dersnotu < 0 || dersnotu > 10)
+            throw "ders notu 0-10 arası olmalı.";
+        } catch (err) {
+          //hata yakala
+          hatailetisi.innerHTML = "hata:" + err;
+        } finally {
+          //haya olsa da olmasa da aşağıdaki kodlar çalışsın.
+          document.getElementById("girilendeger").innerHTML =
+            "girilen değer:" + dersnotu;
+        }
+      }
+    </script>
+  </body>
+</html>

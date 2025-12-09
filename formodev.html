@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <form>
+      Ad:<input type="text" id="ad" /><br />
+      Vize:<input type="text" id="vize1" /><br />
+      <input type="button" value="OK" onclick="kontrol()" /><br />
+      Girilen ad:<span id="yaz"></span><br />
+      Girilen vize:<span id="viz"></span>
+    </form>
+    <script>
+      function kontrol() {
+        let ad = document.getElementById("ad").value;
+        let vize = document.getElementById("vize1").value;
+
+        if (ad == "") {
+          alert("Ad boş olamaz.");
+        }
+        if (vize < 0 || vize > 100) {
+          alert("vize değeri 0'dan küçük veya 100'den büyük olamaz.");
+        }
+        document.getElementById("yaz").innerHTML = ad;
+        document.getElementById("viz").innerHTML = vize;
+      }
+    </script>
+  </body>
+</html>

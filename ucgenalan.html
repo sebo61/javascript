@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      function alan(t, h) {
+        let alan = 0;
+        alan = (t * h) / 2;
+        return alan;
+      }
+
+      let taban = Number(prompt("Üçgenin taban uzunluğunu girin:"));
+      let yukseklik = Number(prompt("Üçgenin yükseklik uzunluğunu girin:"));
+      document.write("Üçgenin alanı: " + alan(taban, yukseklik));
+    </script>
+  </body>
+</html>

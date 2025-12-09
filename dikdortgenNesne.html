@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      class Dikdortgen {
+        constructor(genislik, yukseklik) {
+          this.genislik = genislik;
+          this.yukseklik = yukseklik;
+        }
+        alan() {
+          return this.genislik * this.yukseklik;
+        }
+        cevre() {
+          return 2 * (this.genislik + this.yukseklik);
+        }
+      }
+      let gen = Number(prompt("genişliği giriniz:"));
+      let yuk = Number(prompt("yüksekliği giriniz:"));
+      let d1 = new Dikdortgen(gen, yuk);
+      document.write("alan=" + d1.alan(gen, yuk));
+      document.write("<br>çevre=" + d1.cevre(gen, yuk));
+    </script>
+  </body>
+</html>

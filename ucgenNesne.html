@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>javascript eğitimi</title>
+  </head>
+  <body>
+    <script>
+      class Ucgen {
+        static genislik = 0;
+        static yukseklik = 0;
+        alan() {
+          return (this.genislik * this.yukseklik) / 2;
+        }
+      }
+      let u1 = new Ucgen();
+      u1.yukseklik = 1;
+      u1.genislik = 5;
+      document.write("alan=" + u1.alan());
+      //nesne oluştur
+      let u2=new Ucgen();
+      u2.yukseklik=Number (prompt("yüksekliği giriniz:"));
+      u2.genislik=Number (prompt("genişliği giriniz:"));
+      document.write("<br>u2 alan=" + u2.alan());
+   
+          </script>
+  </body>
+</html>
